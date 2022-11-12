@@ -1,0 +1,12 @@
+##Staves (Kelawet)
+- There are N players plus a ref (Koyme?)
+- Each player starts with some number of point sticks (10?)
+- Players take turns tossing 6 stave halves (1/2" diameter sticks about 6" long cut in half long ways, the flat side is usually decorated)
+- Points are determined by judge:
+  - 1 pt if half are up and half are down
+  - 2 pts if all flat sides are up
+  - 3 pts if all flat sides are down
+- (can staves be lying across one another?)
+- Point sticks are taken from 1 other player (to left? right?)
+- (players could get back into the game?)
+- Winner is whoever acquires all of the point sticks 

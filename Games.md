@@ -1,4 +1,4 @@
-##Staves (Kelawet)
+## Staves (Kelawet)
 - There are N players plus a ref (Koyme?)
 - Each player starts with some number of point sticks (10?)
 - Players take turns tossing 6 stave halves (1/2" diameter sticks about 6" long cut in half long ways, the flat side is usually decorated)
